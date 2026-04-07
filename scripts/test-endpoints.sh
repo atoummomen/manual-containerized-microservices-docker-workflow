@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -e
+
 echo "Checking initial stock..."
 curl http://localhost:5000/stock
 echo
